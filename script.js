@@ -54,7 +54,7 @@ if (lightboxLinks.length) {
   lightboxLinks.forEach(link => link.addEventListener('click', e => {
     e.preventDefault();
     // przeglądamy zdjęcia z tej samej galerii (np. brwi, usta, opinie)
-    const container = link.parentElement;
+    const container = link.closest('.removal-photos') || link.parentElement;
     group = [...container.querySelectorAll('[data-lightbox]')];
     lightbox.classList.toggle('is-single', group.length < 2);
     show(group.indexOf(link));
