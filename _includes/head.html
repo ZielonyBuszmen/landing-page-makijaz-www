@@ -1,6 +1,5 @@
   {% assign brand = site.data.booking.legacy_brand %}
   {% if page.booking_variant %}{% assign brand = site.data.booking.profile_brand %}{% endif %}
-  <meta charset="UTF-8">
   {% if page.google_site_verification %}<meta name="google-site-verification" content="{{ page.google_site_verification | escape }}" />{% endif %}
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | escape }}</title>
