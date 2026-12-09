@@ -1,0 +1,18 @@
+- label: O mnie
+  url: /o-mnie.html
+- label: Usługi
+  url: /uslugi.html
+- label: Portfolio
+  url: /portfolio.html
+- label: Cennik
+  url: /cennik.html
+- label: Opinie
+  url: /opinie.html
+- label: Przed zabiegiem
+  url: /przed-zabiegiem.html
+- label: FAQ
+  url: /faq.html
+- label: Regulamin
+  url: /regulamin.html
+- label: Kontakt
+  url: /kontakt.html

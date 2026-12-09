@@ -1,0 +1,4 @@
+{% assign active_url = page.active_menu_url | default: page.url %}
+{% for item in site.data.navigation %}
+  <li><a href="{{ item.url }}"{% if active_url == item.url %} class="active"{% endif %}{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label | escape }}</a></li>
+{% endfor %}

@@ -1,0 +1,27 @@
+legacy_url: https://nataliagrodkiewicz.booksy.com/k/
+profile_url: https://booksy.com/pl-pl/104044_natalia-grodkiewicz-brow-make-up-artist_brwi-i-rzesy_4404_pruszkow
+legacy_brand: "Natalia Grodkiewicz brow & make-up artist"
+profile_brand: "Natalia Grodkiewicz Brow & Make up Artist"
+hours:
+  mon_thu: "12:00–19:00"
+  friday: "10:00–17:00"
+  saturday: Wybrane soboty według dostępności w Booksy
+variants:
+  home:
+    popup_before: Zabieg lub konsultację możesz umówić w
+    popup_link: Booksy
+    popup_after: ". Jeśli masz pytanie i nie odbiorę telefonu, zostaw wiadomość SMS, a oddzwonię."
+  pricing:
+    button_label: Umów w Booksy
+    mobile_menu_label: Menu mobilne
+    separate_hours: true
+    popup_before: Wizytę lub konsultację możesz umówić w
+    popup_link: Booksy
+    popup_after: ". Jeśli masz pytanie i nie odbiorę telefonu, zostaw wiadomość SMS, a oddzwonię."
+  removal:
+    button_label: Umów w Booksy
+    mobile_menu_label: Menu mobilne
+    separate_hours: true
+    popup_before: Konsultację możesz
+    popup_link: zarezerwować w Booksy
+    popup_after: " lub umówić telefonicznie. Jeśli nie odbiorę, zostaw wiadomość SMS."

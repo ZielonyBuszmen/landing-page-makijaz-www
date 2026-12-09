@@ -1,0 +1,38 @@
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a href="/" class="logo logo--dark">NG<span>Natalia Grodkiewicz</span></a>
+      {% assign brand = site.data.booking.legacy_brand %}
+      {% if include.booking %}{% assign brand = site.data.booking.profile_brand %}{% endif %}
+      <p class="footer__copy">{{ brand | escape }}<br>© 2026 Natalia Grodkiewicz</p>
+    </div>
+    <ul class="footer__links">
+      <li><a href="/o-mnie.html">O mnie</a></li>
+      <li><a href="/uslugi.html">Usługi</a></li>
+      <li><a href="/portfolio.html">Portfolio</a></li>
+      <li><a href="/cennik.html">Cennik</a></li>
+      <li><a href="/opinie.html">Opinie</a></li>
+      <li><a href="/przed-zabiegiem.html">Przed zabiegiem i przeciwwskazania</a></li>
+      <li><a href="/faq.html">FAQ</a></li>
+      <li><a href="/regulamin.html">Regulamin</a></li>
+      <li><a href="/kontakt.html">Kontakt i dojazd</a></li>
+      <li><a href="/polityka-prywatnosci.html">Polityka prywatności</a></li>
+    </ul>
+    <div class="footer__contact">
+      <p>Tel.: <a href="tel:+48699864858">+48 699 864 858</a></p>
+      <p>Adres: <a href="https://maps.app.goo.gl/C7wtLCn59jESsGDr9" target="_blank" rel="noopener">Pruszków, Kraszewskiego 27</a></p>
+      {% assign hours = site.data.booking.hours %}
+      {% if include.booking.separate_hours %}
+      <p>Pon.–czw. {{ hours.mon_thu }}<br>Pt. {{ hours.friday }}<br>{{ hours.saturday }}</p>
+      {% elsif include.booking %}
+      <p>Godziny: pon.–czw. {{ hours.mon_thu }}, pt. {{ hours.friday }}.<br>{{ hours.saturday }}.<br>Niedz. nieczynne.</p>
+      {% else %}
+      <p>Godziny: pon.–czw. {{ hours.mon_thu }}, pt. {{ hours.friday }}<br>{{ hours.saturday }}<br>Niedz. nieczynne</p>
+      {% endif %}
+      <p>Instagram: <a href="https://www.instagram.com/nataliagrodkiewicz.pmu/" target="_blank" rel="noopener">@nataliagrodkiewicz.pmu</a></p>
+      <p>Facebook: <a href="https://www.facebook.com/people/Natalia-Grodkiewicz-Makija%C5%BC-permanentny-Pruszk%C3%B3w/100039896664338/" target="_blank" rel="noopener">Natalia Grodkiewicz</a></p>
+      <div class="footer__social"><a href="https://www.instagram.com/nataliagrodkiewicz.pmu/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2"/></svg></a><a href="https://www.facebook.com/people/Natalia-Grodkiewicz-Makija%C5%BC-permanentny-Pruszk%C3%B3w/100039896664338/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg></a></div>
+    </div>
+  </div>
+</footer>

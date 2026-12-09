@@ -1,0 +1,31 @@
+{% capture service_navigation %}
+<li><a href="o-mnie.html">O mnie</a></li>
+<li><a href="uslugi.html">Usługi</a></li>
+<li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="cennik.html">Cennik</a></li>
+<li><a href="kontakt.html">Kontakt</a></li>
+{% endcapture %}
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="masthead">
+    <div class="masthead__inner">
+      <a class="wordmark" href="/" aria-label="Natalia Grodkiewicz — strona główna">
+        <span class="wordmark__initials" aria-hidden="true">NG</span>
+        <span class="wordmark__name" aria-hidden="true">Natalia Grodkiewicz</span>
+      </a>
+      <nav class="site-nav" aria-label="Menu główne">
+        <ul>
+{{ service_navigation }}
+        </ul>
+      </nav>
+      <a class="button button--outline masthead__appointment" href="{{ site.data.booking.profile_url | escape }}">Umów wizytę</a>
+      <details class="mobile-nav">
+        <summary aria-label="Menu główne"><span class="hamburger" aria-hidden="true"></span></summary>
+        <nav aria-label="Menu mobilne">
+          <ul>
+{{ service_navigation }}
+          </ul>
+          <a class="button button--dark" href="{{ site.data.booking.profile_url | escape }}">Umów wizytę <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+        </nav>
+      </details>
+    </div>
+  </header>

@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<main>
+  <article>
+    <header class="page-header">
+      <div class="container narrow">
+        <h1>{{ page.title | escape }}</h1>
+      </div>
+    </header>
+    <div class="section">
+      <div class="container{% if page.sidebar_links.size > 0 %} grid-2{% else %} narrow{% endif %}">
+        <div>
+          {{ content }}
+        </div>
+        {% if page.sidebar_links.size > 0 %}
+        <aside class="service__aside" aria-labelledby="poradnik-linki">
+          <h2 id="poradnik-linki">Przydatne strony</h2>
+          <ul class="list">
+            {% for item in page.sidebar_links %}
+            <li><a class="link" href="{{ item.url | escape }}">{{ item.label | escape }}</a></li>
+            {% endfor %}
+          </ul>
+        </aside>
+        {% endif %}
+      </div>
+    </div>
+  </article>
+</main>

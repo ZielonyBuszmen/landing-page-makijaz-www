@@ -1,0 +1,53 @@
+<style>
+    .removal-landing .nav ul { column-gap: clamp(11px, 1.35vw, 22px); }
+    .removal-hero { padding: clamp(122px, 12vw, 175px) 0 clamp(42px, 6vw, 84px); text-align: left; }
+    .removal-hero__grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .8fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+    .removal-hero h1 { font-size: clamp(38px, 4.65vw, 62px); }
+    .removal-hero h2 { font-family: var(--serif); font-size: clamp(21px, 3vw, 28px); font-weight: 400; line-height: 1.18; margin-top: 16px; }
+    .removal-hero p { animation: none; margin-top: 14px; }
+    .removal-hero .btn { margin: 0; }
+    .removal-hero__photo { display: block; width: min(100%, 400px); justify-self: end; }
+    .removal-hero__photo a { display: block; }
+    .removal-hero__photo img { width: 100%; }
+    .removal-hero a:focus-visible, .removal-page a:focus-visible, .removal-page summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+    .removal-nav { border-block: 1px solid var(--grey); }
+    .removal-nav ul { display: flex; flex-wrap: wrap; gap: 8px 26px; padding-block: 13px; }
+    .removal-nav a { display: block; padding-block: 5px; font-size: 15px; font-weight: 400; text-decoration: underline; text-underline-offset: .22em; }
+
+    .removal-section { padding-block: clamp(31px, 5vw, 58px); scroll-margin-top: 100px; }
+    .removal-section + .removal-section { border-top: 1px solid var(--grey); }
+    .removal-section .title { font-size: clamp(31px, 4vw, 43px); margin-bottom: 20px; }
+    .removal-section .subtitle { margin-top: 27px; margin-bottom: 10px; }
+    .removal-section :is(ul, ol):not(.removal-prices) { padding-inline-start: 1.4em; margin-block: .7em 1em; }
+    .removal-section ul:not(.removal-prices) { list-style: disc; }
+    .removal-section li + li { margin-top: .35em; }
+    .removal-section a:not(.btn) { text-decoration: underline; text-underline-offset: .18em; }
+    .removal-price .service__aside { padding: clamp(16px, 4vw, 29px); margin: 18px 0; background: var(--pink); }
+    .removal-prices li { padding: 9px 0; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 3px 14px; }
+    .removal-prices li + li { border-top: 1px solid rgba(0,0,0,.17); margin: 0; }
+    .removal-prices li span { white-space: nowrap; font-family: var(--serif); font-size: 21px; }
+    .removal-section .photos { margin-top: 24px; gap: 10px; }
+    .removal-section .photos img { aspect-ratio: 9 / 16; object-fit: contain; background: var(--pink); }
+    .removal-hero__photo figcaption, .removal-photos figcaption { margin-top: 8px; font-size: 15px; line-height: 1.45; }
+
+    .removal-faq details { border-bottom: 1px solid var(--grey); }
+    .removal-faq details:first-of-type { margin-top: 14px; border-top: 1px solid var(--grey); }
+    .removal-faq summary { cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 14px; list-style: none; padding: 12px 0; }
+    .removal-faq summary::-webkit-details-marker { display: none; }
+    .removal-faq summary::after { content: "+"; flex: none; font-size: 22px; font-weight: 300; }
+    .removal-faq details[open] summary::after { content: "−"; }
+    .removal-faq summary .subtitle { margin: 0; font-size: clamp(22px, 3vw, 26px); }
+    .removal-faq__answer { padding-bottom: 17px; }
+    .removal-booking { padding: clamp(34px, 5vw, 58px) clamp(17px, 4vw, 37px); margin: 0 0 clamp(35px, 6vw, 70px); background: var(--pink); }
+    .removal-booking .btn { margin-top: 8px; }
+
+    @media (max-width: 760px) {
+      .removal-hero__grid { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+      .removal-hero__photo { justify-self: start; max-width: 320px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .removal-hero h1 { animation: none; }
+    }
+  </style>
