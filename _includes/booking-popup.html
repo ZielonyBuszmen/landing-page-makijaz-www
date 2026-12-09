@@ -1,0 +1,24 @@
+<!-- POPUP: ZADZWOŃ (otwierany przyciskiem „Zadzwoń”) -->
+<div class="popup" id="popup">
+  <div class="popup__box">
+    <button class="popup__close" data-close-popup aria-label="Zamknij">&times;</button>
+    <div class="popup__form">
+      <h4>Zadzwoń</h4>
+      {% if include.booking %}
+      <p>{{ include.booking.popup_before | escape }} <a class="link" href="{{ site.data.booking.profile_url | escape }}" target="_blank" rel="noopener">{{ include.booking.popup_link | escape }}</a>{{ include.booking.popup_after | escape }}</p>
+      {% else %}
+      <p>Zapisów na zabiegi dokonujemy za pośrednictwem numeru telefonu. Jeśli nie możemy odebrać telefonu, prosimy o pozostawienie wiadomości SMS, oddzwonimy.</p>
+      {% endif %}
+      <span class="popup__label">Tel.:</span>
+      <a href="tel:+48699864858" class="popup__phone">+48 699 864 858</a>
+      {% assign hours = site.data.booking.hours %}
+      <p>{% if include.booking.separate_hours %}Pon.–czw.{% else %}Godziny: pon.–czw.{% endif %} {{ hours.mon_thu }}, pt. {{ hours.friday }}. {{ hours.saturday }}.</p>
+      <p>Adres: Pruszków, Kraszewskiego 27</p>
+      <div class="popup__actions">
+        <a href="tel:+48699864858" class="btn btn--dark">Zadzwoń</a>
+        <a href="sms:+48699864858" class="btn btn--outline-dark">Wyślij SMS</a>
+      </div>
+      <p class="popup__note">Dokonanie zapisu na zabieg oznacza pełną akceptację <a href="/regulamin.html" class="link">regulaminu</a>. Sprawdź też <a href="/przed-zabiegiem.html#przeciwwskazania" class="link">przeciwwskazania</a>.</p>
+    </div>
+  </div>
+</div>

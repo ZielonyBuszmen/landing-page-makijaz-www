@@ -1,0 +1,10 @@
+---
+layout: base
+---
+{% assign booking = site.data.booking.variants[page.booking_variant] %}
+{% include header.html booking=booking %}
+{{ content }}
+{% include footer.html booking=booking %}
+{% include booking-popup.html booking=booking %}
+<script src="/script.js"></script>
+{% if page.extra_script %}<script src="{{ page.extra_script | escape }}"></script>{% endif %}

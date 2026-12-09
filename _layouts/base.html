@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  {% if page.head %}{% include {{ page.head }} %}{% else %}{% include head.html %}{% endif %}
+</head>
+<body{% if page.body_class %} class="{{ page.body_class | escape }}"{% endif %}>
+  {{ content }}
+</body>
+</html>

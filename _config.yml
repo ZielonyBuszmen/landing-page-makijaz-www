@@ -1,0 +1,13 @@
+url: https://nataliagrodkiewicz.pl
+baseurl: ""
+lang: pl
+timezone: Europe/Warsaw
+
+exclude:
+  - AGENTS.md
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - "*.local"
+  - "*.local.*"
+  - vendor/bundle/
